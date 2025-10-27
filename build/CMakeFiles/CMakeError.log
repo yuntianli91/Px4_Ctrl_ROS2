@@ -1,0 +1,1386 @@
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_16265/fast && /usr/bin/make -f CMakeFiles/cmTC_16265.dir/build.make CMakeFiles/cmTC_16265.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_16265.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_16265.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_16265
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_16265.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_16265.dir/src.c.o  -o cmTC_16265 
+/usr/bin/ld: CMakeFiles/cmTC_16265.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_16265.dir/build.make:87: cmTC_16265] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_16265/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_955c8/fast && /usr/bin/make -f CMakeFiles/cmTC_955c8.dir/build.make CMakeFiles/cmTC_955c8.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_955c8.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_955c8.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_955c8
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_955c8.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_955c8.dir/CheckFunctionExists.c.o  -o cmTC_955c8  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_955c8.dir/build.make:87: cmTC_955c8] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_955c8/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_787aa/fast && /usr/bin/make -f CMakeFiles/cmTC_787aa.dir/build.make CMakeFiles/cmTC_787aa.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_787aa.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_787aa.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_787aa
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_787aa.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_787aa.dir/src.c.o  -o cmTC_787aa 
+/usr/bin/ld: CMakeFiles/cmTC_787aa.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_787aa.dir/build.make:87: cmTC_787aa] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_787aa/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_3c264/fast && /usr/bin/make -f CMakeFiles/cmTC_3c264.dir/build.make CMakeFiles/cmTC_3c264.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_3c264.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_3c264.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_3c264
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3c264.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_3c264.dir/CheckFunctionExists.c.o  -o cmTC_3c264  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_3c264.dir/build.make:87: cmTC_3c264] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_3c264/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_99e94/fast && /usr/bin/make -f CMakeFiles/cmTC_99e94.dir/build.make CMakeFiles/cmTC_99e94.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_99e94.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_99e94.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_99e94
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_99e94.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_99e94.dir/src.c.o  -o cmTC_99e94 
+/usr/bin/ld: CMakeFiles/cmTC_99e94.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_99e94.dir/build.make:87: cmTC_99e94] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_99e94/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_f2b75/fast && /usr/bin/make -f CMakeFiles/cmTC_f2b75.dir/build.make CMakeFiles/cmTC_f2b75.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_f2b75.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_f2b75.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_f2b75
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f2b75.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_f2b75.dir/CheckFunctionExists.c.o  -o cmTC_f2b75  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_f2b75.dir/build.make:87: cmTC_f2b75] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_f2b75/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_c3450/fast && /usr/bin/make -f CMakeFiles/cmTC_c3450.dir/build.make CMakeFiles/cmTC_c3450.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_c3450.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_c3450.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_c3450
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c3450.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_c3450.dir/src.c.o  -o cmTC_c3450 
+/usr/bin/ld: CMakeFiles/cmTC_c3450.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_c3450.dir/build.make:87: cmTC_c3450] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_c3450/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_f1740/fast && /usr/bin/make -f CMakeFiles/cmTC_f1740.dir/build.make CMakeFiles/cmTC_f1740.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_f1740.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_f1740.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_f1740
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f1740.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_f1740.dir/CheckFunctionExists.c.o  -o cmTC_f1740  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_f1740.dir/build.make:87: cmTC_f1740] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_f1740/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_92f58/fast && /usr/bin/make -f CMakeFiles/cmTC_92f58.dir/build.make CMakeFiles/cmTC_92f58.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_92f58.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_92f58.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_92f58
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_92f58.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_92f58.dir/src.c.o  -o cmTC_92f58 
+/usr/bin/ld: CMakeFiles/cmTC_92f58.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_92f58.dir/build.make:87: cmTC_92f58] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_92f58/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_69930/fast && /usr/bin/make -f CMakeFiles/cmTC_69930.dir/build.make CMakeFiles/cmTC_69930.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_69930.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_69930.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_69930
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_69930.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_69930.dir/CheckFunctionExists.c.o  -o cmTC_69930  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_69930.dir/build.make:87: cmTC_69930] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_69930/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_c9a0a/fast && /usr/bin/make -f CMakeFiles/cmTC_c9a0a.dir/build.make CMakeFiles/cmTC_c9a0a.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_c9a0a.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_c9a0a.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_c9a0a
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c9a0a.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_c9a0a.dir/src.c.o  -o cmTC_c9a0a 
+/usr/bin/ld: CMakeFiles/cmTC_c9a0a.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_c9a0a.dir/build.make:87: cmTC_c9a0a] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_c9a0a/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_053b9/fast && /usr/bin/make -f CMakeFiles/cmTC_053b9.dir/build.make CMakeFiles/cmTC_053b9.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_053b9.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_053b9.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_053b9
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_053b9.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_053b9.dir/CheckFunctionExists.c.o  -o cmTC_053b9  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_053b9.dir/build.make:87: cmTC_053b9] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_053b9/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_353c4/fast && /usr/bin/make -f CMakeFiles/cmTC_353c4.dir/build.make CMakeFiles/cmTC_353c4.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_353c4.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_353c4.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_353c4
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_353c4.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_353c4.dir/src.c.o  -o cmTC_353c4 
+/usr/bin/ld: CMakeFiles/cmTC_353c4.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_353c4.dir/build.make:87: cmTC_353c4] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_353c4/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_59020/fast && /usr/bin/make -f CMakeFiles/cmTC_59020.dir/build.make CMakeFiles/cmTC_59020.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_59020.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_59020.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_59020
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_59020.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_59020.dir/CheckFunctionExists.c.o  -o cmTC_59020  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_59020.dir/build.make:87: cmTC_59020] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_59020/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_3bc86/fast && /usr/bin/make -f CMakeFiles/cmTC_3bc86.dir/build.make CMakeFiles/cmTC_3bc86.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_3bc86.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_3bc86.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_3bc86
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3bc86.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_3bc86.dir/src.c.o  -o cmTC_3bc86 
+/usr/bin/ld: CMakeFiles/cmTC_3bc86.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_3bc86.dir/build.make:87: cmTC_3bc86] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_3bc86/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_84702/fast && /usr/bin/make -f CMakeFiles/cmTC_84702.dir/build.make CMakeFiles/cmTC_84702.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_84702.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_84702.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_84702
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_84702.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_84702.dir/CheckFunctionExists.c.o  -o cmTC_84702  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_84702.dir/build.make:87: cmTC_84702] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_84702/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_6dd19/fast && /usr/bin/make -f CMakeFiles/cmTC_6dd19.dir/build.make CMakeFiles/cmTC_6dd19.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_6dd19.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_6dd19.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_6dd19
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6dd19.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_6dd19.dir/src.c.o  -o cmTC_6dd19 
+/usr/bin/ld: CMakeFiles/cmTC_6dd19.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_6dd19.dir/build.make:87: cmTC_6dd19] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_6dd19/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_085e7/fast && /usr/bin/make -f CMakeFiles/cmTC_085e7.dir/build.make CMakeFiles/cmTC_085e7.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_085e7.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_085e7.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_085e7
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_085e7.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_085e7.dir/CheckFunctionExists.c.o  -o cmTC_085e7  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_085e7.dir/build.make:87: cmTC_085e7] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_085e7/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_9cdd5/fast && /usr/bin/make -f CMakeFiles/cmTC_9cdd5.dir/build.make CMakeFiles/cmTC_9cdd5.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_9cdd5.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_9cdd5.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_9cdd5
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9cdd5.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_9cdd5.dir/src.c.o  -o cmTC_9cdd5 
+/usr/bin/ld: CMakeFiles/cmTC_9cdd5.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_9cdd5.dir/build.make:87: cmTC_9cdd5] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_9cdd5/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_bdf53/fast && /usr/bin/make -f CMakeFiles/cmTC_bdf53.dir/build.make CMakeFiles/cmTC_bdf53.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_bdf53.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_bdf53.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_bdf53
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bdf53.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_bdf53.dir/CheckFunctionExists.c.o  -o cmTC_bdf53  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_bdf53.dir/build.make:87: cmTC_bdf53] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_bdf53/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_ccacd/fast && /usr/bin/make -f CMakeFiles/cmTC_ccacd.dir/build.make CMakeFiles/cmTC_ccacd.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_ccacd.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_ccacd.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_ccacd
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ccacd.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_ccacd.dir/src.c.o  -o cmTC_ccacd 
+/usr/bin/ld: CMakeFiles/cmTC_ccacd.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_ccacd.dir/build.make:87: cmTC_ccacd] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_ccacd/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_e93ec/fast && /usr/bin/make -f CMakeFiles/cmTC_e93ec.dir/build.make CMakeFiles/cmTC_e93ec.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_e93ec.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_e93ec.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_e93ec
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e93ec.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_e93ec.dir/CheckFunctionExists.c.o  -o cmTC_e93ec  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_e93ec.dir/build.make:87: cmTC_e93ec] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_e93ec/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_c2f12/fast && /usr/bin/make -f CMakeFiles/cmTC_c2f12.dir/build.make CMakeFiles/cmTC_c2f12.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_c2f12.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_c2f12.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_c2f12
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c2f12.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_c2f12.dir/src.c.o  -o cmTC_c2f12 
+/usr/bin/ld: CMakeFiles/cmTC_c2f12.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_c2f12.dir/build.make:87: cmTC_c2f12] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_c2f12/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_e9f9f/fast && /usr/bin/make -f CMakeFiles/cmTC_e9f9f.dir/build.make CMakeFiles/cmTC_e9f9f.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_e9f9f.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_e9f9f.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_e9f9f
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e9f9f.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_e9f9f.dir/CheckFunctionExists.c.o  -o cmTC_e9f9f  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_e9f9f.dir/build.make:87: cmTC_e9f9f] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_e9f9f/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_5a746/fast && /usr/bin/make -f CMakeFiles/cmTC_5a746.dir/build.make CMakeFiles/cmTC_5a746.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_5a746.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_5a746.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_5a746
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5a746.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_5a746.dir/src.c.o  -o cmTC_5a746 
+/usr/bin/ld: CMakeFiles/cmTC_5a746.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_5a746.dir/build.make:87: cmTC_5a746] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_5a746/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_fae1c/fast && /usr/bin/make -f CMakeFiles/cmTC_fae1c.dir/build.make CMakeFiles/cmTC_fae1c.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_fae1c.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_fae1c.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_fae1c
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fae1c.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_fae1c.dir/CheckFunctionExists.c.o  -o cmTC_fae1c  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_fae1c.dir/build.make:87: cmTC_fae1c] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_fae1c/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_17c35/fast && /usr/bin/make -f CMakeFiles/cmTC_17c35.dir/build.make CMakeFiles/cmTC_17c35.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_17c35.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_17c35.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_17c35
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_17c35.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_17c35.dir/src.c.o  -o cmTC_17c35 
+/usr/bin/ld: CMakeFiles/cmTC_17c35.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_17c35.dir/build.make:87: cmTC_17c35] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_17c35/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_fdc77/fast && /usr/bin/make -f CMakeFiles/cmTC_fdc77.dir/build.make CMakeFiles/cmTC_fdc77.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_fdc77.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_fdc77.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_fdc77
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fdc77.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_fdc77.dir/CheckFunctionExists.c.o  -o cmTC_fdc77  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_fdc77.dir/build.make:87: cmTC_fdc77] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_fdc77/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_5dbe6/fast && /usr/bin/make -f CMakeFiles/cmTC_5dbe6.dir/build.make CMakeFiles/cmTC_5dbe6.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_5dbe6.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_5dbe6.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_5dbe6
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5dbe6.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_5dbe6.dir/src.c.o  -o cmTC_5dbe6 
+/usr/bin/ld: CMakeFiles/cmTC_5dbe6.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_5dbe6.dir/build.make:87: cmTC_5dbe6] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_5dbe6/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_44380/fast && /usr/bin/make -f CMakeFiles/cmTC_44380.dir/build.make CMakeFiles/cmTC_44380.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_44380.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_44380.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_44380
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_44380.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_44380.dir/CheckFunctionExists.c.o  -o cmTC_44380  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_44380.dir/build.make:87: cmTC_44380] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_44380/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_03c09/fast && /usr/bin/make -f CMakeFiles/cmTC_03c09.dir/build.make CMakeFiles/cmTC_03c09.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_03c09.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_03c09.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_03c09
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_03c09.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_03c09.dir/src.c.o  -o cmTC_03c09 
+/usr/bin/ld: CMakeFiles/cmTC_03c09.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_03c09.dir/build.make:87: cmTC_03c09] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_03c09/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_18df6/fast && /usr/bin/make -f CMakeFiles/cmTC_18df6.dir/build.make CMakeFiles/cmTC_18df6.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_18df6.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_18df6.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_18df6
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_18df6.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_18df6.dir/CheckFunctionExists.c.o  -o cmTC_18df6  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_18df6.dir/build.make:87: cmTC_18df6] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_18df6/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_5f14d/fast && /usr/bin/make -f CMakeFiles/cmTC_5f14d.dir/build.make CMakeFiles/cmTC_5f14d.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_5f14d.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_5f14d.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_5f14d
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5f14d.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_5f14d.dir/src.c.o  -o cmTC_5f14d 
+/usr/bin/ld: CMakeFiles/cmTC_5f14d.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_5f14d.dir/build.make:87: cmTC_5f14d] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_5f14d/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_ba036/fast && /usr/bin/make -f CMakeFiles/cmTC_ba036.dir/build.make CMakeFiles/cmTC_ba036.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_ba036.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_ba036.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_ba036
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ba036.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_ba036.dir/CheckFunctionExists.c.o  -o cmTC_ba036  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_ba036.dir/build.make:87: cmTC_ba036] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_ba036/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_a1a75/fast && /usr/bin/make -f CMakeFiles/cmTC_a1a75.dir/build.make CMakeFiles/cmTC_a1a75.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_a1a75.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_a1a75.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_a1a75
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a1a75.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_a1a75.dir/src.c.o  -o cmTC_a1a75 
+/usr/bin/ld: CMakeFiles/cmTC_a1a75.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_a1a75.dir/build.make:87: cmTC_a1a75] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_a1a75/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_5fdee/fast && /usr/bin/make -f CMakeFiles/cmTC_5fdee.dir/build.make CMakeFiles/cmTC_5fdee.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_5fdee.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_5fdee.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_5fdee
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5fdee.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_5fdee.dir/CheckFunctionExists.c.o  -o cmTC_5fdee  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_5fdee.dir/build.make:87: cmTC_5fdee] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_5fdee/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_c019f/fast && /usr/bin/make -f CMakeFiles/cmTC_c019f.dir/build.make CMakeFiles/cmTC_c019f.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_c019f.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_c019f.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_c019f
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c019f.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_c019f.dir/src.c.o  -o cmTC_c019f 
+/usr/bin/ld: CMakeFiles/cmTC_c019f.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_c019f.dir/build.make:87: cmTC_c019f] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_c019f/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_edf5e/fast && /usr/bin/make -f CMakeFiles/cmTC_edf5e.dir/build.make CMakeFiles/cmTC_edf5e.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_edf5e.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_edf5e.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_edf5e
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_edf5e.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_edf5e.dir/CheckFunctionExists.c.o  -o cmTC_edf5e  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_edf5e.dir/build.make:87: cmTC_edf5e] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_edf5e/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_554fc/fast && /usr/bin/make -f CMakeFiles/cmTC_554fc.dir/build.make CMakeFiles/cmTC_554fc.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_554fc.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_554fc.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_554fc
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_554fc.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_554fc.dir/src.c.o  -o cmTC_554fc 
+/usr/bin/ld: CMakeFiles/cmTC_554fc.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_554fc.dir/build.make:87: cmTC_554fc] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_554fc/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_4678a/fast && /usr/bin/make -f CMakeFiles/cmTC_4678a.dir/build.make CMakeFiles/cmTC_4678a.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_4678a.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_4678a.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_4678a
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4678a.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_4678a.dir/CheckFunctionExists.c.o  -o cmTC_4678a  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_4678a.dir/build.make:87: cmTC_4678a] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_4678a/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_cf55d/fast && /usr/bin/make -f CMakeFiles/cmTC_cf55d.dir/build.make CMakeFiles/cmTC_cf55d.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_cf55d.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_cf55d.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_cf55d
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cf55d.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_cf55d.dir/src.c.o  -o cmTC_cf55d 
+/usr/bin/ld: CMakeFiles/cmTC_cf55d.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_cf55d.dir/build.make:87: cmTC_cf55d] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_cf55d/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_a50f4/fast && /usr/bin/make -f CMakeFiles/cmTC_a50f4.dir/build.make CMakeFiles/cmTC_a50f4.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_a50f4.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_a50f4.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_a50f4
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a50f4.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_a50f4.dir/CheckFunctionExists.c.o  -o cmTC_a50f4  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_a50f4.dir/build.make:87: cmTC_a50f4] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_a50f4/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_bfd84/fast && /usr/bin/make -f CMakeFiles/cmTC_bfd84.dir/build.make CMakeFiles/cmTC_bfd84.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_bfd84.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_bfd84.dir/src.c.o   -c /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_bfd84
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bfd84.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    -rdynamic CMakeFiles/cmTC_bfd84.dir/src.c.o  -o cmTC_bfd84 
+/usr/bin/ld: CMakeFiles/cmTC_bfd84.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_bfd84.dir/build.make:87: cmTC_bfd84] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_bfd84/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_fb69e/fast && /usr/bin/make -f CMakeFiles/cmTC_fb69e.dir/build.make CMakeFiles/cmTC_fb69e.dir/build
+make[1]: Entering directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_fb69e.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_fb69e.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_fb69e
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fb69e.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    -rdynamic CMakeFiles/cmTC_fb69e.dir/CheckFunctionExists.c.o  -o cmTC_fb69e  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_fb69e.dir/build.make:87: cmTC_fb69e] Error 1
+make[1]: Leaving directory '/home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_fb69e/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/yuntian/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_70c28 && [1/2] Building C object CMakeFiles/cmTC_70c28.dir/src.c.o
+[2/2] Linking C executable cmTC_70c28
+FAILED: cmTC_70c28 
+: && /usr/bin/gcc  -rdynamic CMakeFiles/cmTC_70c28.dir/src.c.o -o cmTC_70c28   && :
+/usr/bin/ld: CMakeFiles/cmTC_70c28.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x5e): undefined reference to `pthread_cancel'
+/usr/bin/ld: src.c:(.text+0x6f): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+ninja: build stopped: subcommand failed.
+
+
+Source file was:
+#include <pthread.h>
+
+static void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_cancel(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/yuntian/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_d1621 && [1/2] Building C object CMakeFiles/cmTC_d1621.dir/CheckFunctionExists.c.o
+[2/2] Linking C executable cmTC_d1621
+FAILED: cmTC_d1621 
+: && /usr/bin/gcc -DCHECK_FUNCTION_EXISTS=pthread_create -rdynamic CMakeFiles/cmTC_d1621.dir/CheckFunctionExists.c.o -o cmTC_d1621  -lpthreads && :
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+ninja: build stopped: subcommand failed.
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/pml-omni/ros1_ws/src/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make -f Makefile cmTC_abecb/fast && /usr/bin/make  -f CMakeFiles/cmTC_abecb.dir/build.make CMakeFiles/cmTC_abecb.dir/build
+make[1]: Entering directory '/home/pml-omni/ros1_ws/src/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_abecb.dir/src.c.o
+/usr/bin/aarch64-linux-gnu-gcc -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_abecb.dir/src.c.o -c /home/pml-omni/ros1_ws/src/px4ctrl/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_abecb
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_abecb.dir/link.txt --verbose=1
+/usr/bin/aarch64-linux-gnu-gcc -rdynamic CMakeFiles/cmTC_abecb.dir/src.c.o -o cmTC_abecb 
+/usr/bin/ld: CMakeFiles/cmTC_abecb.dir/src.c.o: in function `main':
+src.c:(.text+0x48): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x50): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x58): undefined reference to `pthread_cancel'
+/usr/bin/ld: src.c:(.text+0x64): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_abecb.dir/build.make:99: cmTC_abecb] Error 1
+make[1]: Leaving directory '/home/pml-omni/ros1_ws/src/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:127: cmTC_abecb/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+static void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_cancel(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/pml-omni/ros1_ws/src/px4ctrl/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make -f Makefile cmTC_7dd86/fast && /usr/bin/make  -f CMakeFiles/cmTC_7dd86.dir/build.make CMakeFiles/cmTC_7dd86.dir/build
+make[1]: Entering directory '/home/pml-omni/ros1_ws/src/px4ctrl/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_7dd86.dir/CheckFunctionExists.c.o
+/usr/bin/aarch64-linux-gnu-gcc   -DCHECK_FUNCTION_EXISTS=pthread_create -o CMakeFiles/cmTC_7dd86.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.24/Modules/CheckFunctionExists.c
+Linking C executable cmTC_7dd86
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7dd86.dir/link.txt --verbose=1
+/usr/bin/aarch64-linux-gnu-gcc  -DCHECK_FUNCTION_EXISTS=pthread_create -rdynamic CMakeFiles/cmTC_7dd86.dir/CheckFunctionExists.c.o -o cmTC_7dd86  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_7dd86.dir/build.make:99: cmTC_7dd86] Error 1
+make[1]: Leaving directory '/home/pml-omni/ros1_ws/src/px4ctrl/build/CMakeFiles/CMakeTmp'
+make: *** [Makefile:127: cmTC_7dd86/fast] Error 2
+
+
+

@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/pml-omni/ros1_ws/src/px4ctrl/build/devel/setup.sh

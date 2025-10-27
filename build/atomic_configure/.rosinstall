@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/yuntian-uav/gitRepo/Omni/Fast-Drone-250/src/realflight_modules/px4ctrl/build/devel/setup.sh
